@@ -1,0 +1,364 @@
+{
+  "transactions": [
+    {
+      "id": "TXN-1001",
+      "date": "2026-11-24",
+      "product": "Workspace Basic",
+      "quantity": 1,
+      "amount": 499,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1002",
+      "date": "2026-11-05",
+      "product": "Workspace Plus",
+      "quantity": 1,
+      "amount": 999,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1003",
+      "date": "2026-11-19",
+      "product": "Automation Pack",
+      "quantity": 1,
+      "amount": 1499,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1004",
+      "date": "2026-11-03",
+      "product": "Workspace Basic",
+      "quantity": 1,
+      "amount": 499,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1005",
+      "date": "2026-11-20",
+      "product": "Workspace Plus",
+      "quantity": 3,
+      "amount": 2997,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1006",
+      "date": "2026-11-23",
+      "product": "Automation Pack",
+      "quantity": 1,
+      "amount": 1499,
+      "currency": "INR",
+      "status": "Refunded"
+    },
+    {
+      "id": "TXN-1007",
+      "date": "2026-11-15",
+      "product": "Analytics Add-on",
+      "quantity": 1,
+      "amount": 299,
+      "currency": "INR",
+      "status": "Refunded"
+    },
+    {
+      "id": "TXN-1008",
+      "date": "2026-11-25",
+      "product": "Team Annual",
+      "quantity": 1,
+      "amount": 7999,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1009",
+      "date": "2026-11-09",
+      "product": "Analytics Add-on",
+      "quantity": 2,
+      "amount": 598,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1010",
+      "date": "2026-11-04",
+      "product": "Workspace Plus",
+      "quantity": 2,
+      "amount": 1998,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1011",
+      "date": "2026-11-12",
+      "product": "Analytics Add-on",
+      "quantity": 1,
+      "amount": 299,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1012",
+      "date": "2026-11-26",
+      "product": "Automation Pack",
+      "quantity": 2,
+      "amount": 2998,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1013",
+      "date": "2026-11-04",
+      "product": "Analytics Add-on",
+      "quantity": 3,
+      "amount": 897,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1014",
+      "date": "2026-11-10",
+      "product": "Workspace Basic",
+      "quantity": 3,
+      "amount": 1497,
+      "currency": "INR",
+      "status": "Refunded"
+    },
+    {
+      "id": "TXN-1015",
+      "date": "2026-11-07",
+      "product": "Team Annual",
+      "quantity": 3,
+      "amount": 23997,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1016",
+      "date": "2026-11-08",
+      "product": "Workspace Basic",
+      "quantity": 3,
+      "amount": 1497,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1017",
+      "date": "2026-11-28",
+      "product": "Workspace Basic",
+      "quantity": 1,
+      "amount": 499,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1018",
+      "date": "2026-11-15",
+      "product": "Analytics Add-on",
+      "quantity": 2,
+      "amount": 598,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1019",
+      "date": "2026-11-12",
+      "product": "Workspace Plus",
+      "quantity": 2,
+      "amount": 1998,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1020",
+      "date": "2026-11-30",
+      "product": "Team Annual",
+      "quantity": 3,
+      "amount": 23997,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1021",
+      "date": "2026-11-06",
+      "product": "Automation Pack",
+      "quantity": 3,
+      "amount": 4497,
+      "currency": "INR",
+      "status": "Refunded"
+    },
+    {
+      "id": "TXN-1022",
+      "date": "2026-11-15",
+      "product": "Workspace Plus",
+      "quantity": 1,
+      "amount": 999,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1023",
+      "date": "2026-11-23",
+      "product": "Team Annual",
+      "quantity": 3,
+      "amount": 23997,
+      "currency": "INR",
+      "status": "Refunded"
+    },
+    {
+      "id": "TXN-1024",
+      "date": "2026-11-11",
+      "product": "Workspace Plus",
+      "quantity": 3,
+      "amount": 2997,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1025",
+      "date": "2026-11-26",
+      "product": "Workspace Plus",
+      "quantity": 1,
+      "amount": 999,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1026",
+      "date": "2026-11-03",
+      "product": "Analytics Add-on",
+      "quantity": 2,
+      "amount": 598,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1027",
+      "date": "2026-11-11",
+      "product": "Automation Pack",
+      "quantity": 3,
+      "amount": 4497,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1028",
+      "date": "2026-11-29",
+      "product": "Analytics Add-on",
+      "quantity": 2,
+      "amount": 598,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1029",
+      "date": "2026-11-05",
+      "product": "Workspace Plus",
+      "quantity": 2,
+      "amount": 1998,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1030",
+      "date": "2026-11-09",
+      "product": "Automation Pack",
+      "quantity": 3,
+      "amount": 4497,
+      "currency": "INR",
+      "status": "Refunded"
+    },
+    {
+      "id": "TXN-1031",
+      "date": "2026-11-13",
+      "product": "Analytics Add-on",
+      "quantity": 3,
+      "amount": 897,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1032",
+      "date": "2026-11-17",
+      "product": "Workspace Plus",
+      "quantity": 1,
+      "amount": 999,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1033",
+      "date": "2026-11-28",
+      "product": "Workspace Basic",
+      "quantity": 1,
+      "amount": 499,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1034",
+      "date": "2026-11-06",
+      "product": "Workspace Plus",
+      "quantity": 3,
+      "amount": 2997,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1035",
+      "date": "2026-11-13",
+      "product": "Automation Pack",
+      "quantity": 1,
+      "amount": 1499,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1036",
+      "date": "2026-11-17",
+      "product": "Automation Pack",
+      "quantity": 2,
+      "amount": 2998,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1037",
+      "date": "2026-11-22",
+      "product": "Automation Pack",
+      "quantity": 1,
+      "amount": 1499,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1038",
+      "date": "2026-11-25",
+      "product": "Automation Pack",
+      "quantity": 2,
+      "amount": 2998,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1039",
+      "date": "2026-11-14",
+      "product": "Workspace Basic",
+      "quantity": 2,
+      "amount": 998,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1040",
+      "date": "2026-11-24",
+      "product": "Analytics Add-on",
+      "quantity": 1,
+      "amount": 299,
+      "currency": "INR",
+      "status": "Paid"
+    }
+  ]
+}

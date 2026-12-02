@@ -1,0 +1,41 @@
+
+.toolbar {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 170px 170px;
+  gap: 12px;
+  width: 100%;
+}
+
+.search,
+.select {
+  width: 100%;
+  min-width: 0;
+  height: 43px;
+  padding: 0 13px;
+  border: 1px solid #dce4e9;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #172c3c;
+  font-size: 13px;
+}
+
+.search::placeholder {
+  color: #82919b;
+}
+
+@media (max-width: 600px) {
+  .toolbar {
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  .search {
+    grid-column: 1 / -1;
+  }
+
+  .search,
+  .select {
+    height: 41px;
+    font-size: 12px;
+  }
+}

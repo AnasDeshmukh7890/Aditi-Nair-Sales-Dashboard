@@ -1,0 +1,180 @@
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
+  background: #f3f6f8;
+  overflow-x: clip;
+}
+
+.main {
+  width: min(1320px, calc(100% - 48px));
+  max-width: 1320px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 38px 0 25px;
+}
+
+.heading {
+  margin-bottom: 25px;
+  min-width: 0;
+}
+
+.heading h1 {
+  margin: 0;
+  color: #172c3c;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.heading p {
+  margin: 8px 0 0;
+  color: #516575;
+  font-size: 14px;
+}
+
+.summaryGrid {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 28px;
+}
+
+.summaryGrid > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.transactionPanel {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  background: #ffffff;
+  border: 1px solid #dce4e9;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+  margin-bottom: 20px;
+}
+
+.panelHeader h2 {
+  margin: 0;
+  color: #172c3c;
+  font-size: 19px;
+}
+
+.panelHeader p {
+  margin: 6px 0 0;
+  color: #82919b;
+  font-size: 12px;
+}
+
+.message {
+  padding: 45px 15px;
+  text-align: center;
+  color: #516575;
+}
+
+.error {
+  padding: 35px 15px;
+  text-align: center;
+  color: #a83232;
+}
+
+.error p {
+  margin: 0 0 14px;
+}
+
+.error button {
+  padding: 10px 20px;
+  background: #087f83;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.footer {
+  padding: 22px 0 5px;
+  color: #82919b;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .main {
+    width: calc(100% - 40px);
+  }
+
+  .summaryGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .main {
+    width: calc(100% - 28px);
+    padding: 27px 0 20px;
+  }
+
+  .heading {
+    margin-bottom: 20px;
+  }
+
+  .heading h1 {
+    font-size: 23px;
+  }
+
+  .heading p {
+    font-size: 12px;
+  }
+
+  .summaryGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .transactionPanel {
+    padding: 15px 12px;
+  }
+
+  .panelHeader {
+    margin-bottom: 17px;
+  }
+
+  .panelHeader h2 {
+    font-size: 17px;
+  }
+}
+
+/* Extra small mobile */
+@media (max-width: 340px) {
+  .main {
+    width: calc(100% - 20px);
+    padding-top: 22px;
+  }
+
+  .summaryGrid {
+    gap: 8px;
+  }
+
+  .heading h1 {
+    font-size: 20px;
+  }
+
+  .transactionPanel {
+    padding: 13px 10px;
+  }
+}
